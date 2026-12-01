@@ -1,0 +1,9 @@
+FUENTES DE LA PRÁCTICA FINAL (Semana Tech)
+==========================================
+Todas son de código abierto con licencia SIL Open Font License 1.1 (ver LICENCIA-OFL-1.1.txt):
+Montserrat, Merriweather, Playfair Display, Oswald, Lora y Source Sans 3.
+Proceden de Fontsource (fontsource.org), subconjunto «latin» (incluye tildes y ñ), formato woff2.
+
+Para el texto del cuerpo, todas las personas usan Source Sans 3 (400 y 700).
+Para los títulos, cada persona usa la fuente que le toca según su variante (ficha, apartado 2).
+Copia a tu carpeta fuentes/ SOLO los archivos que uses.

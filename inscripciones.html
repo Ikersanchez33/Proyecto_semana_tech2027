@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="icon" href="img/favicon.svg" >
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pagina de inscripcion para la semana tech 2027 en la EFA El Campico">
+    <title>Inscricciones · Semana Tech 2027</title>
+</head>
+<body>
+    <header>
+        <div>
+            <img src="img/gemini-svg.svg" alt="Logo de la semana tech">
+            <h2>SEMANA TECH</h2>
+        </div>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="programa.html">Programa</a>
+            <a href="inscripciones.html">Inscripciones</a>
+        </nav>
+    </header>
+    <main>
+        <div class="cabecera-pagina">
+            <h1>Inscripción</h1><br>
+            <p>Rellena el formulario. Los campos con asterisco son obligatorios.</p>
+        </div>
+    </main>
+    <section class="contenido">
+        <form action="index.html" method="post">
+            <p>
+                <label for="nombres">Nombre y apellidos*</label><br>
+                <input type="text" required id="nombres" name="nombre">
+            </p>
+            <p>
+                <label for="correo">Correo electronico*</label><br>
+                <input type="email" required id="correo" placeholder="ejemplo@ejemplo.com" name="mail">
+            </p>
+            <p>
+                <label for="curso">Curso*</label><br>
+                <select id="curso" required name="curso">
+                    <option selected disabled  value="">Elige tu curso...</option>
+                    <option value="1dam">1º DAM</option>
+                    <option value="2daw">2º DAM</option>
+                    <option value="2daw">2º DAW</option>
+                </select>
+            </p>
+            <fieldset>
+                <legend>Talleres que te interesan</legend><br>
+                <div><input type="checkbox" name="robotica" value="robotica"> <label>Robotica</label></div>
+                <div><input type="checkbox" name="git" value="git"> <label>Git</label></div>
+                <div><input type="checkbox" name="seguridad" value="seguridad"> <label>Seguridad</label></div>
+                <div><input type="checkbox" name="redes" value="redes"> <label>Redes</label></div>
+            </fieldset>
+            <p>
+                <label for="comen">Comentarios</label ><br>
+                <textarea name="comentarios" id="comen" rows="4"></textarea>
+            </p>
+            <p>
+                <input type="submit" value="Enviar inscripción" id="buton">
+            </p>
+        </form>
+    </section>
+    <footer>
+        <p>© 2027 Semana Tech · EFA El Campico · <a href="mailto:semanatech@efacampico.example">semanatech@efacampico.example</a></p><br>
+        <p>Maquetado por: Iker Sanchez Torá · Nº de lista N</p>
+    </footer>
+</body>
+</html>
